@@ -1,2 +1,2 @@
-localstack\
-.terraform\
+localstack/
+.terraform/
